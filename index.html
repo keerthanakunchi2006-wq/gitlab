@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Networking Service Request</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>TechNet Solutions</h1>
+    <h2>Networking Service Request Form</h2>
+
+    <form action="process.php" method="POST" id="requestForm">
+
+        <label>Full Name:</label>
+        <input type="text" name="name" id="name"
+        placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" id="email"
+        placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" id="phone"
+        pattern="[0-9]{10}" placeholder="10 digit number"
+        required>
+
+        <label>Address:</label>
+        <textarea name="address" required></textarea>
+
+        <label>Service Required:</label>
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option>LAN Installation</option>
+            <option>WAN Configuration</option>
+            <option>Router Setup</option>
+            <option>Wi-Fi Installation</option>
+            <option>Network Troubleshooting</option>
+        </select>
+
+        <label>Network Type:</label>
+        <select name="network" required>
+            <option value="">Select Network</option>
+            <option>LAN</option>
+            <option>WAN</option>
+            <option>Wireless Network</option>
+        </select>
+
+        <label>Preferred Date:</label>
+        <input type="date" name="date" required>
+
+        <label>Additional Requirements:</label>
+        <textarea name="message"></textarea>
+
+        <button type="submit">Submit Request</button>
+
+    </form>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
